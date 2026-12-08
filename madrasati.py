@@ -1,16 +1,4 @@
-"""API-only client for Madrasati (schools.madrasati.sa) student assignments.
 
-Everything runs over plain HTTPS requests: Microsoft Entra ID sign-in, page
-scraping for the IDs the SPA embeds, and the JSON endpoints the site itself
-calls. No browser, no WebDriver.
-
-Only the pieces the solver needs are implemented:
-  - login()                Microsoft account -> madrasati session cookies
-  - subjects()             subject IDs/names from the student home page
-  - assignments()          assignment cards for one subject
-  - open_assignment()      questions + anti-forgery token for one assignment
-  - submit()               POST SolveStudentLectureAssignment, parse the result
-"""
 
 from __future__ import annotations
 
